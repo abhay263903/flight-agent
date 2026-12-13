@@ -36,6 +36,7 @@ An [eve](https://eve.dev) AI agent that helps a stranded air traveller in India 
    npx eve dev
    ```
 4. *(Optional — Telegram testing)* Expose local port `2000` over HTTPS (e.g., via `cloudflared tunnel --url http://127.0.0.1:2000`) and register `https://<your-tunnel-url>/eve/v1/telegram` with Telegram's `setWebhook` API using `TELEGRAM_WEBHOOK_SECRET_TOKEN`.
+- **Prerequisite:** Requires Node.js 26 (`node -v`).
 
 ## Example Conversations
 
